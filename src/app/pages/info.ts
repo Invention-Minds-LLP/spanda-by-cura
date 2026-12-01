@@ -38,6 +38,27 @@ const home: Crumb = { label: 'Home', link: '/' };
       </div>
     </section>
 
+    <section class="block founder-block" aria-labelledby="founder-h">
+      <div class="wrap founder">
+        <figure class="founder-photo" data-rise>
+          <img
+            [src]="a.founder.photo.src"
+            [width]="a.founder.photo.width"
+            [height]="a.founder.photo.height"
+            [alt]="a.founder.name + ', ' + a.founder.role"
+            loading="lazy"
+          />
+        </figure>
+        <div class="founder-copy" data-rise>
+          <p class="kicker">A message from our founder</p>
+          <h2 id="founder-h">{{ a.founder.name }}</h2>
+          <p class="founder-role">{{ a.founder.role }}</p>
+          <p class="founder-text">{{ a.founder.message }}</p>
+          <blockquote class="founder-quote"><p>{{ a.founder.quote }}</p></blockquote>
+        </div>
+      </div>
+    </section>
+
     <section class="block slim">
       <div class="wrap two-col">
         <div class="prose" data-rise>

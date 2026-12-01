@@ -19,6 +19,15 @@ export const ABOUT = {
     'To make personalised, evidence-informed rehabilitation accessible, and to support functional independence and quality of life.',
   vision:
     'To develop patient-centred rehabilitation services that prioritise clinical quality and meaningful functional goals.',
+  /** Her own published words, reproduced as written on curahospitals.com/about-us (December 2026). */
+  founder: {
+    name: 'Mrs. Shwetha Kenchappa',
+    role: 'Founder and Managing Director, Cura Hospitals',
+    message:
+      'Cura was built on a simple belief: that every person who walks through our doors deserves to be treated with the same care and attention we would give our own family. That belief has shaped every decision we have made, from the doctors we brought on board to the way our teams are trained to communicate with patients.',
+    quote: 'We are not just building a hospital. We are building a place where people feel genuinely looked after, not just treated.',
+    photo: { src: 'img/team/shwetha-kenchappa.webp', width: 615, height: 880 },
+  },
   name: {
     word: 'स्पन्द',
     text: 'Spanda is a Sanskrit word for the first pulse of movement: the small, steady motion from which everything else follows. It reflects how we think about recovery: as progress built from many small steps.',

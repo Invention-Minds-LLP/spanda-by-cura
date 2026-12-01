@@ -675,6 +675,87 @@
     color: var(--accent-ink);
   }
 
+  /* ── About: founder ── */
+  .founder-block {
+    background: var(--cream-deep);
+  }
+  .founder {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(32px, 6vw, 88px);
+    align-items: center;
+  }
+  /* Cut-out portrait standing in a warm panel drawn from the logo's sage and ochre ribbons. */
+  .founder-photo {
+    position: relative;
+    margin: 0;
+    aspect-ratio: 0.86;
+    overflow: hidden;
+    border-radius: 28px;
+    background:
+      radial-gradient(70% 55% at 30% 25%, rgb(193 140 90 / 0.28), transparent 70%),
+      radial-gradient(80% 60% at 80% 85%, rgb(145 163 139 / 0.4), transparent 70%),
+      var(--card);
+    box-shadow: 0 34px 70px -44px rgb(34 54 63 / 0.6);
+  }
+  .founder-photo img {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: auto;
+    height: 94%;
+    translate: -50% 0;
+  }
+  .founder h2 {
+    font-size: clamp(32px, 3.4vw, 48px);
+    line-height: 1.08;
+  }
+  .founder-role {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 7px 16px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--slate);
+  }
+  .founder-text {
+    margin-top: 24px;
+    max-width: 60ch;
+    font-size: clamp(16.5px, 1.2vw, 18px);
+    line-height: 1.7;
+    color: var(--ink-soft);
+  }
+  .founder-quote {
+    margin: 24px 0 0;
+    max-width: 30ch;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(22px, 2vw, 28px);
+    line-height: 1.35;
+    color: var(--accent-ink);
+  }
+  .founder-quote p::before {
+    content: '“';
+  }
+  .founder-quote p::after {
+    content: '”';
+  }
+  @media (max-width: 899px) {
+    .founder {
+      grid-template-columns: 1fr;
+    }
+    .founder-photo {
+      width: min(100%, 420px);
+      margin-inline: auto;
+    }
+    .founder-role {
+      border-radius: 14px; /* the role wraps to two lines on phones; a full pill would look swollen */
+    }
+  }
+
   /* ── About ── */
   .mv-stack {
     display: grid;
